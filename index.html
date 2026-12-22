@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Bean | Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="container navbar">
+            <a href="#home" class="logo">☕ Brew & Bean</a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <p class="eyebrow">YOUR DAILY DOSE OF HAPPINESS</p>
+
+                <h1>Life Begins After <span>Coffee.</span></h1>
+
+                <p class="hero-description">
+                    Freshly brewed coffee, delicious treats, and
+                    cozy moments. Your favorite corner of happiness
+                    is waiting for you.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn">Explore Our Menu</a>
+                    <a href="#about" class="btn btn-outline">
+                        Our Story
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+            <div class="container feature-grid">
+                <article>
+                    <span>☕</span>
+                    <h3>Freshly Brewed</h3>
+                    <p>Every cup made fresh with care.</p>
+                </article>
+
+                <article>
+                    <span>🌱</span>
+                    <h3>Quality Beans</h3>
+                    <p>Carefully selected coffee beans.</p>
+                </article>
+
+                <article>
+                    <span>🥐</span>
+                    <h3>Fresh Treats</h3>
+                    <p>Perfect snacks to pair with your coffee.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Coffee Menu -->
+        <section class="menu-section container" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE CUP OF JOY</p>
+                <h2>Our Favorites</h2>
+                <p>Made with love. Served with a smile.</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="menu-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=700&q=80"
+                        alt="Freshly brewed black coffee"
+                        loading="lazy">
+
+                    <div class="menu-info">
+                        <h3>Classic Americano</h3>
+                        <p>Rich espresso with hot water.</p>
+                        <div class="menu-bottom">
+                            <span class="price">Rs. 180</span>
+                            <button class="order-btn"
+                                data-item="Classic Americano">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+                        alt="Creamy cappuccino coffee"
+                        loading="lazy">
+
+                    <div class="menu-info">
+                        <h3>Creamy Cappuccino</h3>
+                        <p>Espresso topped with silky milk foam.</p>
+                        <div class="menu-bottom">
+                            <span class="price">Rs. 250</span>
+                            <button class="order-btn"
+                                data-item="Creamy Cappuccino">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80"
+                        alt="Latte with delicate milk art"
+                        loading="lazy">
+
+                    <div class="menu-info">
+                        <h3>Vanilla Latte</h3>
+                        <p>Smooth espresso with creamy vanilla milk.</p>
+                        <div class="menu-bottom">
+                            <span class="price">Rs. 280</span>
+                            <button class="order-btn"
+                                data-item="Vanilla Latte">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container about-content">
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=80"
+                        alt="Warm and inviting coffee shop interior"
+                        loading="lazy">
+                </div>
+
+                <div class="about-text">
+                    <p class="eyebrow">MORE THAN JUST COFFEE</p>
+                    <h2>Your Cozy Little Escape</h2>
+
+                    <p>
+                        At Brew & Bean, we believe great coffee
+                        brings people together. Our shop is a place
+                        to relax, connect with friends, study, or
+                        simply enjoy a peaceful moment.
+                    </p>
+
+                    <p>
+                        Every cup tells a story of passion,
+                        quality, and a love for the little things.
+                    </p>
+
+                    <a href="#contact" class="btn">
+                        Visit Our Cafe
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="visit-section container">
+            <p class="eyebrow">YOUR TABLE IS WAITING</p>
+            <h2>Good Coffee. Good Mood.</h2>
+            <p>Come for the coffee, stay for the cozy vibes.</p>
+            <a href="#contact" class="btn">Find Us</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <div>
+                <a href="#home" class="logo">☕ Brew & Bean</a>
+                <p>Your daily dose of happiness.</p>
+            </div>
+
+            <div>
+                <h3>Visit Us</h3>
+                <p>123 Coffee Street, Kathmandu, Nepal</p>
+                <p>Open daily: 8 AM – 8 PM</p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <a href="mailto:hello@brewandbean.example">
+                    Email Us
+                </a>
+                <p>Follow us for your daily coffee fix.</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>
+                &copy; <span id="year"></span> Brew & Bean.
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
